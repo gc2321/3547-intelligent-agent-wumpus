@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Test and coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# IDE / editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and local data
+*.log
+reports/
+
+# Optional: matplotlib caches, etc.
+*.png
+*.pdf
+.pdf
+*.ipynb
+execute-plan.md
+session-notes.md
